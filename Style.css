@@ -1,0 +1,188 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --NavbarColor: rgb(247, 250, 253);
+    --Display: flex;
+    --JustifyContent: center;
+    --AlignItems: center;
+    --FlexFlow: row wrap;
+    --FontFamily: "Poppins", sans-serif;
+    --FontStyle: normal;
+}
+
+nav {
+    min-height: 70px;
+    display: flex;
+    justify-content: var(--JustifyContent);
+    /* justify-content: space-around; */
+    /* column-gap: 300px; */
+    align-items: var(--AlignItems);
+    column-gap: 300px;
+    background-color: var(--NavbarColor);
+    flex-flow: var(--FlexFlow);
+}
+
+.LogoNameandPunchLine {
+    display: var(--Display);
+    justify-content: var(--JustifyContent);
+    align-items: var(--AlignItems);
+    gap: 10px;
+    flex-flow: var(--FlexFlow);
+}
+
+.Logo {
+    height: 50px;
+    border-radius: 4px;
+}
+
+.Language {
+    height: 27px;
+}
+
+.Name {
+    font-size: 27px;
+    font-family: var(--FontFamily);
+    font-weight: 700;
+    font-style: var(--FontStyle);
+}
+
+.PunchLine {
+    font-family: var(--FontFamily);
+    font-weight: 400;
+    font-style: var(--FontStyle);
+    font-size: 10px;
+}
+
+.Options ul {
+    align-items: center;
+    display: var(--Display);
+    list-style: none;
+    column-gap: 50px;
+    row-gap: 10px;
+    flex-flow: var(--FlexFlow);
+}
+
+.Options ul li a {
+    column-gap: 6px;
+    text-decoration: none;
+    color: black;
+    font-family: var(--FontFamily);
+    font-weight: 500;
+    font-style: var(--FontStyle);
+    font-size: 14px;
+}
+
+.Options ul li a:hover {
+    text-decoration: underline;
+}
+
+main {
+    width: auto;
+    margin: 20px 0 30px;
+    padding: 0px 3px 0px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    align-items: var(--AlignItems);
+    justify-items: center;
+}
+
+.UltraEdit {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    align-items: var(--AlignItems);
+    gap: 20px;
+}
+
+.Logo1 {
+    height: 50px;
+    border-radius: 4px;
+}
+
+.Download {
+    font-family: var(--FontFamily);
+    font-weight: 600;
+}
+
+.Version {
+    font-family: var(--FontFamily);
+    font-size: 10px;
+    font-style: var(--FontStyle);
+    font-weight: 300;
+}
+
+.DifferentLanguages {
+    background-color: rgb(234, 245, 255);
+    width: 350px;
+    height: 200px;
+    /* gap: 10px;
+    row-gap: 0px; */
+    border-radius: 10px;
+    display: grid;
+    grid-template-areas:
+        "Heading Heading"
+        "Language Language"
+        "Download32 Download64";
+    align-items: var(--AlignItems);
+    justify-items: center;
+    font-family: var(--FontFamily);
+    font-style: var(--FontStyle);
+}
+
+.Heading {
+    grid-area: Heading;
+    /* border: 2px solid black; */
+}
+
+.Heading:hover {
+    transform: translateY(-2px);
+}
+
+.DownloadLanguage {
+    grid-area: Language;
+    font-size: 14px;
+    /* border: 2px solid black; */
+}
+
+.DownloadLanguage:hover {
+    text-decoration: underline;
+}
+
+.Download32 {
+    grid-area: Download32;
+    background-color: rgb(33, 242, 242);
+}
+
+.Download32:hover {
+    background-color: rgb(0, 233, 233);
+}
+
+.Download64 {
+    grid-area: Download64;
+    background-color: rgb(24, 253, 16);
+}
+
+.Download64:hover {
+    background-color: rgb(28, 238, 21);
+}
+
+.DownloadButton {
+    /* border: 2px solid black; */
+    height: 35px;
+    width: 135px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-family: var(--FontFamily);
+}
+
+.DownloadButton:hover {
+    transform: scale(1.03);
+    text-shadow: 0 0px 1px rgba(0, 0, 0, 0.20);
+}
